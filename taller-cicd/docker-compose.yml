@@ -1,16 +1,16 @@
 services:
   postgres:
     image: postgres:17
-    container_name: citasmedicas-postgres
+    container_name: biblioteca-postgres
     restart: unless-stopped
     environment:
-      POSTGRES_USER: citasmedicas
+      POSTGRES_USER: biblioteca
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
-      POSTGRES_DB: citasmedicas_db
+      POSTGRES_DB: biblioteca_db
     ports:
       - "5434:5432"
     volumes:
-      - citasmedicas_pgdata:/var/lib/postgresql/data
+      - biblioteca_pgdata:/var/lib/postgresql/data
 
 volumes:
-  citasmedicas_pgdata:
+  biblioteca_pgdata:
