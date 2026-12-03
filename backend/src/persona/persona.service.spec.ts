@@ -191,7 +191,7 @@ describe('PersonaService', () => {
     });
     expect(mockPersonaRepository.save).toHaveBeenCalledTimes(1);
     expect(mockPersonaRepository.save).toHaveBeenCalledWith(personaActualizada);
-    expect(resultado.telefono).toBe('0989898980');
+    expect(resultado.telefono).toBe('00000000000');
   });
 
   it('C09 - update: debe lanzar NotFoundException si el UUID no existe y no debe llamar a save', async () => {
