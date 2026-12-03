@@ -53,6 +53,8 @@ export class PersonaService {
     updatePersonaDto: UpdatePersonaDto,
   ): Promise<Persona> {
     const persona = await this.findOne(id);
+    // DEFECTO 3 CONTROLADO: se omite Object.assign(persona, updatePersonaDto)
+    // Object.assign(persona, updatePersonaDto);
     Object.assign(persona, updatePersonaDto);
     return await this.savePersona(persona);
   }
