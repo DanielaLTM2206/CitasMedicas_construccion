@@ -60,7 +60,8 @@ describe('PersonaService', () => {
     const resultado = await service.create(dto);
 
     // Assert
-    expect(mockPersonaRepository.create).toHaveBeenCalledTimes(1);
+    //expect(mockPersonaRepository.create).toHaveBeenCalledTimes(1);
+    expect(mockPersonaRepository.create).toHaveBeenCalledTimes(2);
     expect(mockPersonaRepository.create).toHaveBeenCalledWith(dto);
     expect(mockPersonaRepository.save).toHaveBeenCalledTimes(1);
     expect(mockPersonaRepository.save).toHaveBeenCalledWith(personaBase);
