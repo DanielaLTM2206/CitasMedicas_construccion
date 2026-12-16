@@ -36,3 +36,9 @@ out/
 # Archivos de pruebas y cobertura
 coverage/
 .nyc_output/
+
+lab04-kit/
+
+*.lab04.bak
+
+backend/coverage/
